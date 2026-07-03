@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - FocusOS AI Pro</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2 class="logo">FocusOS</h2>
+
+        <a href="#">🏠 Dashboard</a>
+        <a href="#">🍅 Pomodoro</a>
+        <a href="#">✅ Tasks</a>
+        <a href="#">📝 Notes</a>
+        <a href="#">📅 Planner</a>
+        <a href="#">🤖 AI Tools</a>
+
+        <a href="../index.html">🚪 Logout</a>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <h1>Welcome Back 👋</h1>
+
+        <p>Stay focused and productive with AI support.</p>
+
+        <!-- Widgets Grid -->
+        <div class="grid">
+
+            <!-- Timer -->
+            <div class="card">
+
+                <h3>🍅 Pomodoro Timer</h3>
+
+                <h1 id="timer">25:00</h1>
+
+                <button>Start</button>
+                <button>Pause</button>
+                <button>Reset</button>
+
+            </div>
+
+            <!-- Tasks -->
+            <div class="card">
+
+                <h3>✅ Tasks</h3>
+
+                <input type="text" placeholder="Add Task">
+
+                <button>Add</button>
+
+                <ul id="taskList"></ul>
+
+            </div>
+
+            <!-- Notes -->
+            <div class="card">
+
+                <h3>📝 Notes</h3>
+
+                <textarea placeholder="Write your notes..."></textarea>
+
+                <button>Save</button>
+
+            </div>
+
+            <!-- AI Section -->
+            <div class="card">
+
+                <h3>🤖 AI Assistant</h3>
+
+                <textarea placeholder="Ask anything..."></textarea>
+
+                <button>Ask AI</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
